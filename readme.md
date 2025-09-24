@@ -4,6 +4,9 @@
   <img src="asset/icon.png" alt="OpenBehaviorLab Logo" width="200"/>
 </div>
 
+Contact: muchenli1997@gmail.com
+
+*We are at very early stages of development! We welcome your feedback for behaviour analysis! Please don't hesitate to shoot me an email.*
 
 ## Overview
 
